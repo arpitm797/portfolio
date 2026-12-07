@@ -61,8 +61,8 @@ export function ProjectArtwork({ project }: ProjectArtworkProps) {
         <path d="M388 211v17m0-17h8" stroke="#c7aaff" strokeWidth="2"/><rect x="397" y="216" width="44" height="17" rx="5" fill="#a789ff"/><text x="404" y="228" fill="#171322" fontSize="7" fontFamily="Arial">Maya</text>
         <circle cx="581" cy="97" r="7" fill="#bd9cff"/><circle cx="602" cy="97" r="7" fill="#8fcaff"/>
       </>}
-      {project === "course-selling-web-application" && <>
-        <text x="92" y="40" fill="#f0edf8" fontSize="11" fontFamily="Arial" fontWeight="700">learnwell</text>
+      {project === "learnhub" && <>
+        <text x="92" y="40" fill="#f0edf8" fontSize="11" fontFamily="Arial" fontWeight="700">LearnHub</text>
         <rect x="36" y="72" width="112" height="208" rx="9" fill="#171a29" stroke="#ffffff" strokeOpacity=".08"/><circle cx="58" cy="94" r="9" fill="#9bcaff" fillOpacity=".65"/><rect x="76" y="90" width="54" height="7" rx="3" fill="#e9e4f0" fillOpacity=".7"/>
         <rect x="50" y="120" width="84" height="7" rx="3" fill="#b99cff" fillOpacity=".72"/><rect x="50" y="141" width="69" height="5" rx="2" fill="#ffffff" fillOpacity=".2"/><rect x="50" y="157" width="73" height="5" rx="2" fill="#ffffff" fillOpacity=".2"/><rect x="50" y="173" width="60" height="5" rx="2" fill="#ffffff" fillOpacity=".2"/><rect x="50" y="189" width="76" height="5" rx="2" fill="#ffffff" fillOpacity=".2"/>
         <rect x="50" y="225" width="84" height="34" rx="6" fill="#9bcaff" fillOpacity=".17"/><text x="59" y="240" fill="#c6e1ff" fontSize="8" fontFamily="Arial">12 courses</text><text x="59" y="252" fill="#aaa3c4" fontSize="7" fontFamily="Arial">in your library</text>
