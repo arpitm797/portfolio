@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Code2, ExternalLink, Play } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Code2, ExternalLink } from "lucide-react";
 import { contact, projects } from "@/lib/projects";
 import { ProjectArtwork } from "@/components/project-artwork";
 
@@ -30,8 +30,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </div>
 
         <section className="detail-features"><div className="section-kicker">04 / WHAT IT DOES</div><h2>Key features</h2><div className="feature-list">{project.features.map((feature, index) => <div className="feature-item" key={feature}><span>{String(index + 1).padStart(2, "0")}</span><p>{feature}</p><ArrowUpRight size={17} /></div>)}</div></section>
-
-        <section className="detail-video"><div className="section-kicker">05 / WALKTHROUGH</div><h2>See it in action</h2>{project.videoUrl ? <div className="video-frame"><iframe src={project.videoUrl} title={`${project.name} walkthrough`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div> : <div className="media-placeholder video-placeholder"><span className="play-mark"><Play size={22} /></span><b>Video walkthrough coming soon</b><span>Add a YouTube embed URL in the project details.</span></div>}</section>
 
         <section className="detail-footer"><Link href="/#projects" className="text-link"><ArrowLeft size={15} /> Back to all projects</Link><div className="detail-contact"><span>Want to know more?</span><a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contact.email)}`} target="_blank" rel="noreferrer">Email <ArrowUpRight size={15} /></a><a href={`https://wa.me/${contact.phone.replace(/\D/g, "")}`} target="_blank" rel="noreferrer">WhatsApp <ArrowUpRight size={15} /></a></div></section>
       </article>
